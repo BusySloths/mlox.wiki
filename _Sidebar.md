@@ -1,7 +1,3 @@
 - [Welcome 🥳](Welcome%20Busy%20Sloth%20🥳)
-- VM
+- [Troubleshoot](Troubleshooting)
   - [VM — Multipass — OSX 26 — Not reachable after spin up](VM%20—%20Multipass%20—%20OSX%2026%20—%20Not%20reachable%20after%20spin%20up)
-  - [Other VM issues](Other%20VM%20issues)
-- CI
-  - [CI — module not found on Windows runners](CI%20—%20module%20not%20found%20on%20Windows%20runners)
-- Troubleshooting template
