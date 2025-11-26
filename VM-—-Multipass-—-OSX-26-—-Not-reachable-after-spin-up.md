@@ -1,5 +1,10 @@
 # VM — Multipass — OSX 26 — Not reachable after spin up
 
+### Update
+- Don't forget to add e.g. your browser and multipass to connect to also to application installed with mlox on VMs.
+- Don't forget your local firewall settings.
+
+
 Summary
 - Multipass VM starts but is not reachable from the host (Terminal / VS Code) on macOS "OSX 26" due to macOS privacy blocking local network access for the app you used to launch/communicate with the VM.
 
