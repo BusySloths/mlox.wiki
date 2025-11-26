@@ -1,6 +1,7 @@
 # Docker 29 — "client version ... is too old" problem
 
-Update: as of 26.11.2026 MLOX will install the patch autom. for new Ubuntu servers (for localhost mac OSX you still need to apply the path manually).
+### Update
+As of 26.11.2026 MLOX will install the patch autom. for new Ubuntu servers (for localhost mac OSX you still need to apply the path manually).
 
 Summary
 - After upgrading Docker Engine to version 29, some services (notably Traefik) report an error like:
