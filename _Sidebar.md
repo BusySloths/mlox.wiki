@@ -2,3 +2,4 @@
 - [About](Welcome%20Busy%20Sloth%20🥳)
 - [Troubleshoot](Troubleshooting)
   - [VM — Multipass — OSX 26 — Not reachable after spin up](VM%20—%20Multipass%20—%20OSX%2026%20—%20Not%20reachable%20after%20spin%20up)
+  - [Docker 29 — "client version ... is too old" problem](Docker 29 — "client version ... is too old" problem)
